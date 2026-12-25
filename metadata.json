@@ -1,0 +1,6 @@
+{
+  "name": "CamNode",
+  "description": "Zero-bloat 24/7 RTSP/RTSPS camera streaming node with hardware H.264/HEVC encoding, ABR, multi-network routing, and HTTP telemetry API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

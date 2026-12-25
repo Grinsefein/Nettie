@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_light">#FFF3F5F8</color>
+    <color name="bg_white">#FFFFFFFF</color>
+    <color name="bg_btn_neutral">#FFE4E9F0</color>
+    <color name="bg_active_tint">#FFDBEAFE</color>
+    <color name="divider_soft">#FFD8DFE8</color>
+    <color name="text_dark">#FF182230</color>
+    <color name="text_muted">#FF556275</color>
+    <color name="text_blackout_dim">#FF4A5360</color>
+    <color name="accent_blue">#FF2563EB</color>
+    <color name="accent_green">#FF16A34A</color>
+    <color name="accent_amber">#FFD97706</color>
+    <color name="accent_red">#FFDC2626</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
